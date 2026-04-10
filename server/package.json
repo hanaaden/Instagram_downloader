@@ -1,0 +1,35 @@
+{
+	"dependencies": {
+		"axios": "^1.14.0",
+		"bcrypt": "^6.0.0",
+		"cheerio": "^1.2.0",
+		"cookie-parser": "^1.4.7",
+		"cookies-parser": "^1.2.0",
+		"cors": "^2.8.6",
+		"dotenv": "^17.4.1",
+		"express": "^5.2.1",
+		"jsonwebtoken": "^9.0.3",
+		"pg": "^8.20.0",
+		"priyansh-ig-downloader": "^2.0.4",
+		"puppeteer": "^24.40.0",
+		"zod": "^4.3.6"
+	},
+	"scripts": {
+		"dev": "nodemon --watch src --ext ts --exec ts-node src/index.ts",
+		"build": "tsc",
+		"start": "node dist/index.js"
+	},
+	"devDependencies": {
+		"@types/bcrypt": "^6.0.0",
+		"@types/cookie-parser": "^1.4.10",
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.6",
+		"@types/jsonwebtoken": "^9.0.10",
+		"@types/node": "^25.5.2",
+		"@types/pg": "^8.20.0",
+		"nodemon": "^3.1.14",
+		"ts-node": "^10.9.2",
+		"ts-node-dev": "^2.0.0",
+		"typescript": "^6.0.2"
+	}
+}
